@@ -2,6 +2,8 @@
 
 I design app and website interfaces, from user flow and wireframes to the finished screens, and I build front-end projects with React and TypeScript. I also make 3D visuals in Blender.
 
+**Contact:** [inaskadek111@gmail.com](mailto:inaskadek111@gmail.com)
+
 ## Featured work
 
 ### FLOWCRAFT: a visual workflow editor
