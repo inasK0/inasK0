@@ -1,8 +1,14 @@
 # UX/UI Designer & 3D Artist
 
-I design app and website interfaces, from user flow and wireframes to the finished screens. I also make 3D visuals in Blender.
+I design app and website interfaces, from user flow and wireframes to the finished screens, and I build front-end projects with React and TypeScript. I also make 3D visuals in Blender.
 
 ## Featured work
+
+### FLOWCRAFT: a visual workflow editor
+
+[![The FLOWCRAFT editor while a workflow runs](https://raw.githubusercontent.com/inasK0/flowcraft/main/docs/screenshots/editor-running.png)](https://inask0.github.io/flowcraft/)
+
+Draw a workflow, run it as a simulation and see what each step would do. It works in the browser, in English and Arabic, with dark and light themes. Built with React and TypeScript, with help from Claude (AI). [Open the live app](https://inask0.github.io/flowcraft/) or [see the project](https://github.com/inasK0/flowcraft)
 
 ### Tabeq: a construction company website
 
@@ -20,4 +26,5 @@ An Arabic mobile app concept: user flow, wireframes, six finished screens and a 
 
 - **UX:** user flows, wireframes, layouts for Arabic (right to left) and English
 - **UI:** mobile and web screens, colour and type systems, reusable components
+- **Front end:** React, TypeScript, HTML and CSS
 - **3D:** product and architecture visuals in Blender
