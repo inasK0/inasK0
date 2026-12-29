@@ -24,6 +24,13 @@ A building goes up as you scroll, five projects rendered in Blender change from 
 
 An Arabic mobile app concept: user flow, wireframes, six finished screens and a design system. [See the project](https://github.com/inasK0/ui-ux-designs)
 
+## Interface concepts
+
+| Tezgâh | Jur'a | Shams |
+| --- | --- | --- |
+| [![A market poster with fruit printed in four inks](https://raw.githubusercontent.com/inasK0/tezgah-market-website/main/screens/Cover.jpg)](https://github.com/inasK0/tezgah-market-website) | [![A clear pill box on a pink background](https://raw.githubusercontent.com/inasK0/jura-medicine-app/main/screens/Cover.png)](https://github.com/inasK0/jura-medicine-app) | [![Sunset over the roofs of Aleppo](https://raw.githubusercontent.com/inasK0/shams-solar-dashboard/main/screens/Cover.jpg)](https://github.com/inasK0/shams-solar-dashboard) |
+| An online store for a Turkish neighbourhood market, designed like a printed poster. [See the project](https://github.com/inasK0/tezgah-market-website) | An Arabic medicine app that looks like a real pill box, modelled in Blender. [See the project](https://github.com/inasK0/jura-medicine-app) | A dashboard for homes with solar panels, where the hour of the day sets the scene. [See the project](https://github.com/inasK0/shams-solar-dashboard) |
+
 ## What I do
 
 - **UX:** user flows, wireframes, layouts for Arabic (right to left) and English
